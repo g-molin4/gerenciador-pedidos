@@ -1,23 +1,20 @@
-📦 Gerenciador de Pedidos – API REST
+# 📦 Gerenciador de Pedidos – API REST
 
 API REST desenvolvida com Node.js, Express e MongoDB (Mongoose) para gerenciar pedidos.
 Inclui criação, listagem, busca por ID, atualização, exclusão e autenticação JWT.
 
-🚀 Tecnologias utilizadas
+##🚀 Tecnologias utilizadas
 
-Node.js
+- Node.js
+- Express
+- MongoDB
+ -Mongoose
 
-Express
+- dotenv
 
-MongoDB
-
-Mongoose
-
-dotenv
-
-jsonwebtoken (JWT)
+- jsonwebtoken (JWT)
 
 
-!!Documentação!!
+# Documentação
 
-https://documenter.getpostman.com/view/12963087/2sB3dLUrgN
+    https://documenter.getpostman.com/view/12963087/2sB3dLUrgN
