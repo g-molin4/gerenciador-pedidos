@@ -3,7 +3,7 @@
 API REST desenvolvida com Node.js, Express e MongoDB (Mongoose) para gerenciar pedidos.
 Inclui criação, listagem, busca por ID, atualização, exclusão e autenticação JWT.
 
-##🚀 Tecnologias utilizadas
+## 🚀 Tecnologias utilizadas
 
 - Node.js
 - Express
